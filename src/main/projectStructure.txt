@@ -1,0 +1,61 @@
+.
+├── java
+│   ├── cache
+│   │   └── ThumbnailCacheManager.java
+│   ├── com
+│   │   └── zoro2723
+│   │       └── comicreader
+│   │           ├── ButtonTabComponent.java
+│   │           ├── CloseButtonPanel.java
+│   │           ├── ComicReader.java
+│   │           ├── FavoritesPanel.java
+│   │           ├── FileActionListener.java
+│   │           ├── FileItemComponent.java
+│   │           ├── FileItemListener.java
+│   │           ├── FilePanel.java
+│   │           ├── MainFrame.java
+│   │           ├── MyTabbedPane.java
+│   │           ├── RightPanel.java
+│   │           └── SelectionManager.java
+│   ├── config
+│   │   └── AppConfig.java
+│   ├── database
+│   │   ├── DatabaseConnection.java
+│   │   └── TableCheck.java
+│   ├── FileHandler
+│   │   └── FileList.java
+│   ├── viewerPanelPackage
+│   │   ├── ComicPageLoader.java
+│   │   ├── ImageData.java
+│   │   ├── ImagePreviewData.java
+│   │   ├── ImagePreviewPanel.java
+│   │   ├── ImageSetter.java
+│   │   ├── OpenZipPanel.java
+│   │   ├── PreviewPanel.java
+│   │   └── ReaderPanel.java
+│   ├── zipPackage
+│   │   └── ZipReader.java
+│   └── zipPreprocessor
+│       ├── PreprocessingApp.java
+│       └── ZipPreprocessor.java
+├── projectStructure.txt
+└── resources
+    ├── app.properties
+    ├── toolBarIcons
+    │   ├── back.png
+    │   ├── bookmarked.png
+    │   ├── bookmark.png
+    │   ├── close.png
+    │   ├── forward.png
+    │   ├── left.png
+    │   ├── open.png
+    │   ├── previewBack.png
+    │   ├── right.png
+    │   ├── slideShow.png
+    │   └── zipBookmarked.png
+    ├── xmlFiles
+    │   └── config.xml
+    └── zipIcons
+        └── fileIcon.png
+
+16 directories, 43 files
